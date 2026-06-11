@@ -1,0 +1,40 @@
+{
+  "ticker": "TLV",
+  "bvc": {
+    "year": 2026,
+    "revenue": 10779.0,
+    "expenses": 4916.0,
+    "gross_profit": 5113.0,
+    "net_income": null,
+    "net_income_estimated": 4295.0,
+    "units": "milioane RON",
+    "source": "https://bvb.ro/infocont/infocont26/TLV_20260430182514_Buget-si-distribuire-profit-2026.pdf",
+    "notes": "Net income not explicitly stated in 2026 BVC summary table. 2025 actual net profit was 4,095,289,537 RON. Estimated 2026 net at 16% tax rate: ~4,295 milioane RON."
+  },
+  "calendar": [
+    {
+      "date": "2026-04-28",
+      "event": "Adunarea Generala Ordinara Anuala si Extraordinara a Actionarilor"
+    },
+    {
+      "date": "2026-06-15",
+      "event": "Ex-Data dividend 2025"
+    },
+    {
+      "date": "2026-08-21",
+      "event": "Rezultate financiare semestriale 2026"
+    },
+    {
+      "date": "2026-08-24",
+      "event": "Teleconferinta – prezentare rezultate financiare semestrul I"
+    },
+    {
+      "date": "2026-11-20",
+      "event": "Rezultate financiare trimestrul III 2026"
+    },
+    {
+      "date": "2026-11-23",
+      "event": "Teleconferinta – prezentare rezultate financiare trimestrul III"
+    }
+  ]
+}

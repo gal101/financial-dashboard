@@ -1,0 +1,52 @@
+{
+  "ticker": "SAFE",
+  "scraped_at": "2026-05-31T15:00:00+03:00",
+  "bvc": {
+    "year": 2026,
+    "revenue": 69965000.0,
+    "expenses": 51085000.0,
+    "gross_profit": 18880000.0,
+    "net_income": 15859200.0,
+    "ebitda": 25560000.0,
+    "source_pdf": "https://safetech.ro/wp-content/uploads/2026/03/8.-BVC-2026-punctul-5-de-pe-ordinea-de-zi-AGOA.pdf",
+    "local_pdf": "/financial-dashboard/scrape_results/safe_bvc.pdf",
+    "notes": "BVC Consolidat 2026. Revenue = Total venituri consolidate. Net income = Profit net consolidat."
+  },
+  "calendar": [
+    {
+      "date": "2026-04-24",
+      "event": "Adunarea Generala Ordinara Anuala si Extraordinara a Actionarilor",
+      "source": "BVB.ro AGA Calendar"
+    },
+    {
+      "date": "2026-06-02",
+      "event": "Teleconferinta – prezentare rezultate financiare trimestrul I",
+      "source": "BVB.ro Financial Calendar"
+    },
+    {
+      "date": "2026-08-24",
+      "event": "Rezultate financiare semestriale 2026",
+      "source": "BVB.ro Financial Calendar"
+    },
+    {
+      "date": "2026-08-24",
+      "event": "Teleconferinta – prezentare rezultate financiare semestrul I",
+      "source": "BVB.ro Financial Calendar"
+    },
+    {
+      "date": "2026-11-26",
+      "event": "Rezultate financiare trimestrul III 2026",
+      "source": "BVB.ro Financial Calendar"
+    },
+    {
+      "date": "2026-11-26",
+      "event": "Teleconferinta – prezentare rezultate financiare trimestrul III",
+      "source": "BVB.ro Financial Calendar"
+    }
+  ],
+  "scrape_details": {
+    "bvc_page": "https://safetech.ro/adunarile-generale-ordinare-si-extraordinare-ale-actionarilor-safetech-innovations-24-27-04-2026/",
+    "bvb_page": "https://bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=SAFE",
+    "agoa_listing": "https://safetech.ro/investitori/adunari-generale/"
+  }
+}

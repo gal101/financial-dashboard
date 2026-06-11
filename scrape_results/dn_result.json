@@ -1,0 +1,48 @@
+{
+  "ticker": "DN",
+  "bvc": {
+    "year": 2026,
+    "revenue": 200000000,
+    "net_income": 38000000,
+    "ebitda": 85000000,
+    "ebitda_margin": 0.425,
+    "net_margin": 0.19,
+    "revenue_eur": 39227224,
+    "net_income_eur": 7453173,
+    "ebitda_eur": 16671570,
+    "source": "https://dn-agrar.eu/investors/annual-general-meetings/",
+    "pdf": "Income-and-Expenditure-Budget-2026.pdf"
+  },
+  "calendar": [
+    {
+      "date": "2026-01-16",
+      "event": "Adunarea Generala Ordinara a Actionarilor (AGOA)",
+      "type": "AGOA"
+    },
+    {
+      "date": "2026-04-28",
+      "event": "Adunarea Generala Ordinara Anuala si Extraordinara a Actionarilor (AGOA & AGEA)",
+      "type": "AGOA_AGEA"
+    },
+    {
+      "date": "2026-08-24",
+      "event": "Rezultate financiare semestriale 2026",
+      "type": "FINANCIAL_REPORT"
+    },
+    {
+      "date": "2026-08-25",
+      "event": "Teleconferinta – prezentare rezultate financiare semestrul I",
+      "type": "CONFERENCE_CALL"
+    },
+    {
+      "date": "2026-11-23",
+      "event": "Rezultate financiare trimestrul III 2026",
+      "type": "FINANCIAL_REPORT"
+    },
+    {
+      "date": "2026-11-24",
+      "event": "Teleconferinta – prezentare rezultate financiare trimestrul III",
+      "type": "CONFERENCE_CALL"
+    }
+  ]
+}

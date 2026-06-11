@@ -1,0 +1,170 @@
+{
+  "symbol": "H2O",
+  "scraped_at": "2026-05-31T09:38:00Z",
+  "metrics": {
+    "marketCap": 79615049728,
+    "trailingPE": 19.48,
+    "forwardPE": 17.61,
+    "priceToBook": 3.39,
+    "dividendYield": 4.15,
+    "dividendRate": 7.35,
+    "profitMargins": 0.4178,
+    "returnOnEquity": 0.1742,
+    "returnOnAssets": 0.1454,
+    "beta": 0.292,
+    "revenueGrowth": 0.0684,
+    "earningsGrowth": 0.2135,
+    "debtToEquity": 0.01,
+    "priceToSalesTrailing12Months": 7.39,
+    "freeCashflow": 3684059136,
+    "fiftyTwoWeekHigh": 187.0,
+    "fiftyTwoWeekLow": 117.3,
+    "operatingMargins": 0.473
+  },
+  "quarterly": [
+    {
+      "date": "2023-03-31T00:00:00",
+      "items": {
+        "Total Revenue": 2610000000,
+        "Net Income": 1363000000,
+        "Diluted EPS": 3.03
+      }
+    },
+    {
+      "date": "2023-06-30T00:00:00",
+      "items": {
+        "Total Revenue": 2050000000,
+        "Net Income": 841000000,
+        "Diluted EPS": 1.87
+      }
+    },
+    {
+      "date": "2023-09-30T00:00:00",
+      "items": {
+        "Total Revenue": 1920000000,
+        "Net Income": 594000000,
+        "Diluted EPS": 1.32
+      }
+    },
+    {
+      "date": "2023-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 1870000000,
+        "Net Income": 589000000,
+        "Diluted EPS": 1.31
+      }
+    },
+    {
+      "date": "2024-03-31T00:00:00",
+      "items": {
+        "Total Revenue": 2450000000,
+        "Net Income": 999000000,
+        "Diluted EPS": 2.22
+      }
+    },
+    {
+      "date": "2024-06-30T00:00:00",
+      "items": {
+        "Total Revenue": 2380000000,
+        "Net Income": null,
+        "Diluted EPS": null
+      }
+    },
+    {
+      "date": "2024-09-30T00:00:00",
+      "items": {
+        "Total Revenue": 2920000000,
+        "Net Income": 1057000000,
+        "Diluted EPS": 2.35
+      }
+    },
+    {
+      "date": "2024-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 3060000000,
+        "Net Income": 1313000000,
+        "Diluted EPS": 2.92
+      }
+    },
+    {
+      "date": "2025-03-31T00:00:00",
+      "items": {
+        "Total Revenue": null,
+        "Net Income": 589000000,
+        "Diluted EPS": null
+      }
+    },
+    {
+      "date": "2025-06-30T00:00:00",
+      "items": {
+        "Total Revenue": null,
+        "Net Income": 1001000000,
+        "Diluted EPS": null
+      }
+    },
+    {
+      "date": "2025-09-30T00:00:00",
+      "items": {
+        "Total Revenue": null,
+        "Net Income": 720000000,
+        "Diluted EPS": null
+      }
+    },
+    {
+      "date": "2025-12-31T00:00:00",
+      "items": {
+        "Total Revenue": null,
+        "Net Income": 1780000000,
+        "Diluted EPS": null
+      }
+    }
+  ],
+  "annual": [
+    {
+      "date": "2021-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 8780000000,
+        "Net Income": 4460000000,
+        "Diluted EPS": 9.95,
+        "Pretax Income": 5420000000
+      }
+    },
+    {
+      "date": "2022-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 11940000000,
+        "Net Income": 6370000000,
+        "Diluted EPS": 14.17,
+        "Pretax Income": 7460000000
+      }
+    },
+    {
+      "date": "2023-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 8890000000,
+        "Net Income": 4130000000,
+        "Diluted EPS": 9.18,
+        "Pretax Income": 4840000000
+      }
+    },
+    {
+      "date": "2024-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 9500000000,
+        "Net Income": 3370000000,
+        "Diluted EPS": 7.49,
+        "Pretax Income": 3960000000
+      }
+    },
+    {
+      "date": "2025-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 10770000000,
+        "Net Income": 4090000000,
+        "Diluted EPS": 9.09,
+        "Pretax Income": 4820000000
+      }
+    }
+  ],
+  "notes": "Sources: TradingView (BVB:H2O) for financial statements, statistics, ratios, earnings data; Yahoo Finance (H2O.RO) for market data, dividend rate, forward PE, 52-week range, free cash flow, beta. BVB.ro direct pages were blocked by bot detection. Quarterly data extracted from TradingView Earnings tab (EPS and Revenue reported quarterly) and augmented with news-derived net income for 2025 quarters and Q1 2026. Q2 2024 EPS/Net Income missing from TradingView. Q1-Q4 2025 net income estimated from news: Q1=589M (Reuters May 2025), H1=1.59B (Reuters Aug 2025), 9mo=2.31B (Reuters Nov 2025). Full year 2025 data from TradingView statements. Q1 2026 net income=1.31B (Reuters May 2026), revenue ~3.13B. Key discrepancies between sources: Yahoo beta=0.292 vs TradingView beta=0.67; Yahoo debtToEquity=1.107 (seems erroneous) vs TradingView 0.01. Used TradingView for ratios/margins (more granular annual data), Yahoo for market data. Company: S.P.E.E.H. Hidroelectrica S.A., Romanian hydroelectric power producer, listed on Bucharest Stock Exchange since July 2023."
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-06-06T19:15:39.972657+00:00",
+  "updated_at": "2026-06-11T07:18:47.677297+00:00",
   "companies": {
     "BENTO": {
       "simbol": "BENTO",
@@ -7,14 +7,14 @@
       "metrics": {
         "sector": "Technology",
         "industry": "Information Technology Services",
-        "marketCap": 122080523.2,
+        "marketCap": 120120514.8,
         "sharesOutstanding": 14000060,
         "isin": "ROQKJ0LFIS51",
         "earnings": 8663845.0,
         "earnDate": "2026-03-31",
-        "refPrice": 8.24,
-        "trailingPE": 14.09,
-        "forwardPE": 11.01,
+        "refPrice": 8.58,
+        "trailingPE": 13.96,
+        "forwardPE": 10.91,
         "eps": 0.618813,
         "profitMargins": 0.1466
       },
@@ -9397,6 +9397,33 @@
           "low": 8.46,
           "volume": 4090,
           "value": 35128.68
+        },
+        {
+          "date": "2026-06-08",
+          "close": 8.7,
+          "open": 8.72,
+          "high": 8.78,
+          "low": 8.5,
+          "volume": 10692,
+          "value": null
+        },
+        {
+          "date": "2026-06-09",
+          "close": 8.64,
+          "open": 8.7,
+          "high": 8.7,
+          "low": 8.22,
+          "volume": 2614,
+          "value": null
+        },
+        {
+          "date": "2026-06-10",
+          "close": 8.58,
+          "open": 8.64,
+          "high": 8.64,
+          "low": 8.34,
+          "volume": 201,
+          "value": null
         }
       ],
       "calendar": [
@@ -9425,7 +9452,7 @@
           "event": "Raport T3 2026"
         }
       ],
-      "updated_at": "2026-06-06T19:15:39.975178+00:00",
+      "updated_at": "2026-06-11T07:18:47.679973+00:00",
       "bvc": {
         "year": 2026,
         "revenue": 88100000.0,
@@ -9437,18 +9464,18 @@
       "simbol": "DIGI",
       "nume": "Digi Communications",
       "metrics": {
-        "marketCap": 14458835970.9,
+        "marketCap": 14851976526.0,
         "sharesOutstanding": 291215226,
         "isin": "NL0012294474",
         "earnings": -507897130.40000004,
         "earnDate": "2026-03-31",
         "dividend": 1.35,
         "divPrice": 73.0,
-        "refPrice": 49.35,
-        "trailingPE": -26.33,
+        "refPrice": 51.0,
+        "trailingPE": -26.94,
         "eps": -1.885856,
         "profitMargins": -0.0477,
-        "dividendYield": 2.74
+        "dividendYield": 2.65
       },
       "quarterly": [
         {
@@ -20780,6 +20807,42 @@
           "low": 48.7,
           "volume": 62588,
           "value": 3082120.25
+        },
+        {
+          "date": "2026-06-08",
+          "close": 49.95,
+          "open": 49.65,
+          "high": 50.0,
+          "low": 49.1,
+          "volume": 115550,
+          "value": null
+        },
+        {
+          "date": "2026-06-09",
+          "close": 50.8,
+          "open": 50.5,
+          "high": 51.0,
+          "low": 50.4,
+          "volume": 120455,
+          "value": null
+        },
+        {
+          "date": "2026-06-10",
+          "close": 51.0,
+          "open": 50.8,
+          "high": 51.1,
+          "low": 50.5,
+          "volume": 68696,
+          "value": null
+        },
+        {
+          "date": "2026-06-11",
+          "close": 50.9,
+          "open": 50.9,
+          "high": 50.9,
+          "low": 50.9,
+          "volume": 5298,
+          "value": null
         }
       ],
       "calendar": [
@@ -20824,7 +20887,7 @@
           "event": "Rezultate financiare trimestrul III 2026"
         }
       ],
-      "updated_at": "2026-06-06T19:15:39.977986+00:00"
+      "updated_at": "2026-06-11T07:18:47.682904+00:00"
     },
     "DN": {
       "simbol": "DN",
@@ -20832,13 +20895,13 @@
       "metrics": {
         "sector": "Industrials",
         "industry": "Specialty Business Services",
-        "marketCap": 496373978.88,
+        "marketCap": 507510574.56,
         "sharesOutstanding": 159094224,
         "isin": "RO87WII43RS1",
         "earnings": 47851729.0,
         "earnDate": "2026-03-31",
-        "refPrice": 3.06,
-        "forwardPE": 13.06
+        "refPrice": 3.2,
+        "forwardPE": 13.48
       },
       "quarterly": [],
       "annual": [],
@@ -30508,6 +30571,33 @@
           "low": 3.04,
           "volume": 56323,
           "value": 174022.54
+        },
+        {
+          "date": "2026-06-08",
+          "close": 3.1,
+          "open": 3.12,
+          "high": 3.12,
+          "low": 3.07,
+          "volume": 26635,
+          "value": null
+        },
+        {
+          "date": "2026-06-09",
+          "close": 3.22,
+          "open": 3.14,
+          "high": 3.23,
+          "low": 3.14,
+          "volume": 66981,
+          "value": null
+        },
+        {
+          "date": "2026-06-10",
+          "close": 3.2,
+          "open": 3.22,
+          "high": 3.23,
+          "low": 3.17,
+          "volume": 16882,
+          "value": null
         }
       ],
       "calendar": [
@@ -30536,7 +30626,7 @@
           "event": "Teleconferinta – prezentare rezultate financiare trimestrul III"
         }
       ],
-      "updated_at": "2026-06-06T19:15:39.980400+00:00",
+      "updated_at": "2026-06-11T07:18:47.685428+00:00",
       "bvc": {
         "year": 2026,
         "revenue": 200000000.0,
@@ -30548,10 +30638,10 @@
       "simbol": "EBTLVTL19",
       "nume": "Banca Transilvania Turbo Long 10/1.77/1.82",
       "metrics": {
-        "marketCap": 4861000.0,
+        "marketCap": 4884000.0,
         "sharesOutstanding": 100000,
         "isin": "AT0000A2W465",
-        "refPrice": 48.69
+        "refPrice": 48.84
       },
       "quarterly": [],
       "annual": [],
@@ -36279,27 +36369,45 @@
           "low": 48.61,
           "volume": 100,
           "value": 4861.0
+        },
+        {
+          "date": "2026-06-08",
+          "close": 48.9,
+          "open": 48.36,
+          "high": 48.9,
+          "low": 48.33,
+          "volume": 308,
+          "value": null
+        },
+        {
+          "date": "2026-06-09",
+          "close": 48.84,
+          "open": 49.4,
+          "high": 49.4,
+          "low": 48.84,
+          "volume": 603,
+          "value": null
         }
       ],
       "calendar": [],
-      "updated_at": "2026-06-06T19:15:39.981862+00:00"
+      "updated_at": "2026-06-11T07:18:47.686945+00:00"
     },
     "H2O": {
       "simbol": "H2O",
       "nume": "S.p.e.e.h. Hidroelectrica",
       "metrics": {
-        "marketCap": 77725883577.6,
+        "marketCap": 78895370251.8,
         "sharesOutstanding": 449802567,
         "isin": "RO4Q0Z5RO1B6",
         "earnings": 4087758000.0,
         "earnDate": "2026-03-31",
         "dividend": 7.348365,
         "divPrice": 177.0,
-        "refPrice": 171.0,
-        "trailingPE": 19.0,
-        "forwardPE": 21.61,
+        "refPrice": 176.0,
+        "trailingPE": 19.36,
+        "forwardPE": 22.01,
         "eps": 9.092878,
-        "dividendYield": 4.3
+        "dividendYield": 4.18
       },
       "quarterly": [
         {
@@ -42903,6 +43011,33 @@
           "low": 169.8,
           "volume": 28971,
           "value": 4958916.0
+        },
+        {
+          "date": "2026-06-08",
+          "close": 176.0,
+          "open": 172.8,
+          "high": 176.6,
+          "low": 171.8,
+          "volume": 43665,
+          "value": null
+        },
+        {
+          "date": "2026-06-09",
+          "close": 176.0,
+          "open": 176.2,
+          "high": 177.0,
+          "low": 175.0,
+          "volume": 75212,
+          "value": null
+        },
+        {
+          "date": "2026-06-10",
+          "close": 176.0,
+          "open": 176.0,
+          "high": 177.0,
+          "low": 175.0,
+          "volume": 7630,
+          "value": null
         }
       ],
       "calendar": [
@@ -42951,7 +43086,7 @@
           "event": "Teleconferinta – prezentare rezultate financiare trimestrul III"
         }
       ],
-      "updated_at": "2026-06-06T19:15:39.984545+00:00",
+      "updated_at": "2026-06-11T07:18:47.688699+00:00",
       "bvc": {
         "year": 2026,
         "revenue": 11939687000.0,
@@ -42965,12 +43100,12 @@
       "metrics": {
         "sector": "Utilities",
         "industry": "Utilities - Renewable",
-        "marketCap": 6625066250.0,
+        "marketCap": 6650066500.0,
         "sharesOutstanding": 125001250,
         "isin": "CY0200900914",
         "earnings": 451984983.7,
         "earnDate": "2026-03-31",
-        "refPrice": 53.0,
+        "refPrice": 52.8,
         "trailingPE": 78.08,
         "eps": 0.678761,
         "profitMargins": 0.0484
@@ -47559,6 +47694,33 @@
           "low": 52.6,
           "volume": 48024,
           "value": 2544835.2
+        },
+        {
+          "date": "2026-06-08",
+          "close": 53.0,
+          "open": 53.0,
+          "high": 53.8,
+          "low": 52.6,
+          "volume": 37467,
+          "value": null
+        },
+        {
+          "date": "2026-06-09",
+          "close": 53.0,
+          "open": 53.4,
+          "high": 53.4,
+          "low": 52.8,
+          "volume": 209899,
+          "value": null
+        },
+        {
+          "date": "2026-06-10",
+          "close": 52.8,
+          "open": 53.0,
+          "high": 53.4,
+          "low": 52.6,
+          "volume": 34713,
+          "value": null
         }
       ],
       "calendar": [
@@ -47603,7 +47765,7 @@
           "event": "Analysts and Investors Call (Q3 2026 Results)"
         }
       ],
-      "updated_at": "2026-06-06T19:15:39.986762+00:00"
+      "updated_at": "2026-06-11T07:18:47.689958+00:00"
     },
     "SAFE": {
       "simbol": "SAFE",
@@ -47611,14 +47773,14 @@
       "metrics": {
         "sector": "Technology",
         "industry": "Software - Infrastructure",
-        "marketCap": 150676546.678,
+        "marketCap": 146445887.70000002,
         "sharesOutstanding": 162717653,
         "isin": "RO0MDTLNZV25",
         "earnings": 12342649.0,
         "earnDate": "2026-03-31",
-        "refPrice": 0.92,
-        "trailingPE": 12.21,
-        "forwardPE": 9.5,
+        "refPrice": 0.9,
+        "trailingPE": 11.97,
+        "forwardPE": 9.32,
         "eps": 0.075853,
         "profitMargins": 0.3222
       },
@@ -58966,6 +59128,33 @@
           "low": 0.92,
           "volume": 24134,
           "value": 22312.602
+        },
+        {
+          "date": "2026-06-08",
+          "close": 0.918,
+          "open": 0.926,
+          "high": 0.928,
+          "low": 0.91,
+          "volume": 20521,
+          "value": null
+        },
+        {
+          "date": "2026-06-09",
+          "close": 0.908,
+          "open": 0.912,
+          "high": 0.912,
+          "low": 0.9,
+          "volume": 72887,
+          "value": null
+        },
+        {
+          "date": "2026-06-10",
+          "close": 0.9,
+          "open": 0.908,
+          "high": 0.908,
+          "low": 0.89,
+          "volume": 112527,
+          "value": null
         }
       ],
       "calendar": [
@@ -58986,7 +59175,7 @@
           "event": "Rezultate financiare trimestrul III 2026"
         }
       ],
-      "updated_at": "2026-06-06T19:15:39.989549+00:00",
+      "updated_at": "2026-06-11T07:18:47.693086+00:00",
       "bvc": {
         "year": 2026,
         "revenue": 69965000.0,
@@ -58998,14 +59187,14 @@
       "simbol": "SMTL",
       "nume": "Simtel Team",
       "metrics": {
-        "marketCap": 328111759.29999995,
+        "marketCap": 320784201.4,
         "sharesOutstanding": 8141731,
         "isin": "RONLG8JKKYH3",
         "earnings": 561538.0,
         "earnDate": "2026-03-31",
-        "refPrice": 40.2,
-        "trailingPE": 54.67,
-        "forwardPE": 9.84,
+        "refPrice": 39.4,
+        "trailingPE": 53.72,
+        "forwardPE": 9.67,
         "eps": 0.737181,
         "profitMargins": 0.008
       },
@@ -70142,6 +70331,33 @@
           "low": 40.0,
           "volume": 2015,
           "value": 80820.6
+        },
+        {
+          "date": "2026-06-08",
+          "close": 39.7,
+          "open": 40.3,
+          "high": 40.3,
+          "low": 39.7,
+          "volume": 1560,
+          "value": null
+        },
+        {
+          "date": "2026-06-09",
+          "close": 39.6,
+          "open": 40.2,
+          "high": 40.2,
+          "low": 39.6,
+          "volume": 3214,
+          "value": null
+        },
+        {
+          "date": "2026-06-10",
+          "close": 39.4,
+          "open": 39.6,
+          "high": 39.6,
+          "low": 39.0,
+          "volume": 2659,
+          "value": null
         }
       ],
       "calendar": [
@@ -70174,7 +70390,7 @@
           "event": "Publicare rezultate T1 2026"
         }
       ],
-      "updated_at": "2026-06-06T19:15:39.992324+00:00",
+      "updated_at": "2026-06-11T07:18:47.695952+00:00",
       "bvc": {
         "year": 2026,
         "revenue": 907233124.0,
@@ -70188,19 +70404,19 @@
       "metrics": {
         "sector": "Energy",
         "industry": "Oil & Gas Integrated",
-        "marketCap": 64617198739.145996,
+        "marketCap": 64492575405.03,
         "sharesOutstanding": 62311667058,
         "isin": "ROSNPPACNOR9",
         "earnings": 3016670000.0,
         "earnDate": "2026-03-31",
         "dividend": 0.0578,
         "divPrice": 1.057,
-        "refPrice": 1.044,
-        "trailingPE": 21.42,
-        "forwardPE": 22.75,
+        "refPrice": 1.03,
+        "trailingPE": 21.4,
+        "forwardPE": 22.73,
         "eps": 0.04841,
         "profitMargins": 0.0811,
-        "dividendYield": 5.54
+        "dividendYield": 5.61
       },
       "quarterly": [
         {
@@ -81500,6 +81716,33 @@
           "low": 1.037,
           "volume": 7700157,
           "value": 7999123.398
+        },
+        {
+          "date": "2026-06-08",
+          "close": 1.04,
+          "open": 1.037,
+          "high": 1.042,
+          "low": 1.033,
+          "volume": 8134403,
+          "value": null
+        },
+        {
+          "date": "2026-06-09",
+          "close": 1.036,
+          "open": 1.04,
+          "high": 1.04,
+          "low": 1.036,
+          "volume": 7227903,
+          "value": null
+        },
+        {
+          "date": "2026-06-10",
+          "close": 1.03,
+          "open": 1.036,
+          "high": 1.04,
+          "low": 1.03,
+          "volume": 4598424,
+          "value": null
         }
       ],
       "calendar": [
@@ -81520,7 +81763,7 @@
           "event": "Rezultate financiare trimestrul III 2026"
         }
       ],
-      "updated_at": "2026-06-06T19:15:39.995440+00:00",
+      "updated_at": "2026-06-11T07:18:47.699005+00:00",
       "bvc": {
         "year": 2026,
         "revenue": 30891000000.0,
@@ -81534,19 +81777,19 @@
       "metrics": {
         "sector": "Financial Services",
         "industry": "Banks - Regional",
-        "marketCap": 42326308774.5,
+        "marketCap": 41366825216.5,
         "sharesOutstanding": 1090322225,
         "isin": "ROTLVAACNOR1",
         "earnings": 4924731000.0,
         "earnDate": "2026-03-31",
         "dividend": 1.284024,
-        "divPrice": 38.82,
-        "refPrice": 37.7,
-        "trailingPE": 8.64,
-        "forwardPE": 9.85,
+        "divPrice": 37.94,
+        "refPrice": 37.9,
+        "trailingPE": 8.49,
+        "forwardPE": 9.69,
         "eps": 4.49544,
         "profitMargins": 0.4044,
-        "dividendYield": 3.41
+        "dividendYield": 3.39
       },
       "quarterly": [
         {
@@ -92844,6 +93087,42 @@
           "low": 37.84,
           "volume": 248955,
           "value": 9561462.8
+        },
+        {
+          "date": "2026-06-08",
+          "close": 38.3,
+          "open": 38.82,
+          "high": 38.82,
+          "low": 37.8,
+          "volume": 1126188,
+          "value": null
+        },
+        {
+          "date": "2026-06-09",
+          "close": 38.18,
+          "open": 38.6,
+          "high": 38.7,
+          "low": 38.18,
+          "volume": 648327,
+          "value": null
+        },
+        {
+          "date": "2026-06-10",
+          "close": 37.9,
+          "open": 38.18,
+          "high": 38.5,
+          "low": 37.9,
+          "volume": 805141,
+          "value": null
+        },
+        {
+          "date": "2026-06-11",
+          "close": 37.94,
+          "open": 37.94,
+          "high": 37.94,
+          "low": 37.94,
+          "volume": 29793,
+          "value": null
         }
       ],
       "calendar": [
@@ -92872,7 +93151,7 @@
           "event": "Teleconferinta – prezentare rezultate financiare trimestrul III"
         }
       ],
-      "updated_at": "2026-06-06T19:15:39.998534+00:00",
+      "updated_at": "2026-06-11T07:18:47.702160+00:00",
       "bvc": {
         "year": 2026,
         "revenue": 10779000000.0,
@@ -92884,12 +93163,12 @@
       "simbol": "TVBETETF",
       "nume": "Fdi ETF BET Patria-Tradeville",
       "metrics": {
-        "marketCap": 1261012500.0,
-        "sharesOutstanding": 24750000,
+        "marketCap": 1273412000.0,
+        "sharesOutstanding": 24920000,
         "isin": "ROETF0000019",
         "earnings": 13823238.0,
         "earnDate": "2023-06-30",
-        "refPrice": 50.65
+        "refPrice": 51.03
       },
       "quarterly": [],
       "annual": [],
@@ -104107,10 +104386,46 @@
           "low": 50.3,
           "volume": 43167,
           "value": 2190445.54
+        },
+        {
+          "date": "2026-06-08",
+          "close": 51.03,
+          "open": 50.95,
+          "high": 51.07,
+          "low": 50.22,
+          "volume": 91048,
+          "value": null
+        },
+        {
+          "date": "2026-06-09",
+          "close": 51.19,
+          "open": 51.27,
+          "high": 51.35,
+          "low": 51.1,
+          "volume": 49588,
+          "value": null
+        },
+        {
+          "date": "2026-06-10",
+          "close": 51.03,
+          "open": 51.19,
+          "high": 51.36,
+          "low": 50.7,
+          "volume": 101889,
+          "value": null
+        },
+        {
+          "date": "2026-06-11",
+          "close": 51.1,
+          "open": 51.1,
+          "high": 51.1,
+          "low": 51.1,
+          "volume": 3609,
+          "value": null
         }
       ],
       "calendar": [],
-      "updated_at": "2026-06-06T19:15:40.001543+00:00"
+      "updated_at": "2026-06-11T07:18:47.705577+00:00"
     }
   }
 }

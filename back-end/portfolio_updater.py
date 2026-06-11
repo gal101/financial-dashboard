@@ -60,6 +60,9 @@ def fetch_price(client, simbol):
             is_structured = True
         if barriers and len(barriers) > 0 and barriers[0] is not None:
             is_structured = True
+        # Fallback: known structured product prefixes
+        if not is_structured and simbol.startswith("EBTLV"):
+            is_structured = True
         return {
             "price": round(price, 4),
             "change_pct": round(change_pct, 2),
@@ -103,7 +106,11 @@ def load_watchlist():
     return data.get("simbols", [])
 
 def _classify_via_symbol(client, symbol):
-    """Check if a symbol is a structured product by looking at Leverage/Barrier."""
+    """Check if a symbol is a structured product by looking at Leverage/Barrier.
+    Falls back to pattern matching (EBTLV* = Turbo certificates) if API call fails."""
+    # Fast path: known structured product prefixes (no API call needed)
+    if symbol.startswith("EBTLV"):
+        return "struct"
     try:
         res = client.send_request({'cmd': 'Symbol', 'prm': {'symbol': symbol}})
         data = res.get('data', {})

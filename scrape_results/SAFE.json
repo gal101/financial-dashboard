@@ -1,0 +1,160 @@
+{
+  "symbol": "SAFE",
+  "nume": "Safetech Innovations",
+  "scraped_at": "2026-06-01T18:36:08Z",
+  "shares_outstanding": 68082700,
+  "metrics": {
+    "trailingPE": null,
+    "eps": 0.1813
+  },
+  "quarterly": [
+    {
+      "date": "2023-03-31",
+      "items": {
+        "Total Revenue": 6011009,
+        "Net Income": 267519
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2024/11/SAFE-Q1-2024.xlsx"
+    },
+    {
+      "date": "2023-06-30",
+      "items": {
+        "Total Revenue": 7503145,
+        "Net Income": 1219680
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2024/11/SAFE-H1-2024.xlsx"
+    },
+    {
+      "date": "2023-09-30",
+      "items": {
+        "Total Revenue": 6582067,
+        "Net Income": -42252
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2024/11/SAFE-Q3-2024.xlsx"
+    },
+    {
+      "date": "2023-12-31",
+      "items": {
+        "Total Revenue": 11030695,
+        "Net Income": 2385628
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2024/11/SAFE-2023-Annual.xlsx"
+    },
+    {
+      "date": "2024-03-31",
+      "items": {
+        "Total Revenue": 11937871,
+        "Net Income": 1362587
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2024/11/SAFE-Q1-2024.xlsx"
+    },
+    {
+      "date": "2024-06-30",
+      "items": {
+        "Total Revenue": 11290801,
+        "Net Income": 2888086
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2024/11/SAFE-H1-2024.xlsx"
+    },
+    {
+      "date": "2024-09-30",
+      "items": {
+        "Total Revenue": 7509882,
+        "Net Income": 2709337
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2024/11/SAFE-Q3-2024.xlsx"
+    },
+    {
+      "date": "2024-12-31",
+      "items": {
+        "Total Revenue": 12138830,
+        "Net Income": 4113087
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2025/06/SAFE-2024-Annual.xlsx"
+    },
+    {
+      "date": "2025-03-31",
+      "items": {
+        "Total Revenue": 9384270,
+        "Net Income": 2512835
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2025/06/SAFE-Q1-2025.xlsx"
+    },
+    {
+      "date": "2025-06-30",
+      "items": {
+        "Total Revenue": 9829343,
+        "Net Income": 3038615
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2025/09/SAFE-H1-2025.xlsx"
+    },
+    {
+      "date": "2025-09-30",
+      "items": {
+        "Total Revenue": 7631375,
+        "Net Income": 2766802
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2025/12/SAFE-T3-2025.xlsx"
+    },
+    {
+      "date": "2025-12-31",
+      "items": {
+        "Total Revenue": 8705974,
+        "Net Income": 2931761
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2026/03/SAFE_20260324182848_SAFE-EN-2025-Annual-Report.pdf"
+    },
+    {
+      "date": "2026-03-31",
+      "items": {
+        "Total Revenue": 12143909,
+        "Net Income": 3605471
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2026/05/SAFE_20260525143048_EN-SAFE-Q1-2026-Report.pdf"
+    }
+  ],
+  "annual": [
+    {
+      "date": "2021-12-31",
+      "items": {
+        "Total Revenue": 22979966,
+        "Net Income": 6031236
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2023/10/SAFE-2021-results-EN_excel.xlsx"
+    },
+    {
+      "date": "2022-12-31",
+      "items": {
+        "Total Revenue": 31763519,
+        "Net Income": 6029156
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2023/10/SAFE-2022-results-EN_excel.xlsx"
+    },
+    {
+      "date": "2023-12-31",
+      "items": {
+        "Total Revenue": 31126916,
+        "Net Income": 3830575
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2024/11/SAFE-2023-Annual.xlsx"
+    },
+    {
+      "date": "2024-12-31",
+      "items": {
+        "Total Revenue": 42877384,
+        "Net Income": 11073097
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2025/06/SAFE-2024-Annual.xlsx"
+    },
+    {
+      "date": "2025-12-31",
+      "items": {
+        "Total Revenue": 35550962,
+        "Net Income": 11250013
+      },
+      "source_url": "https://safetech.ro/wp-content/uploads/2026/03/SAFE_20260324182848_SAFE-EN-2025-Annual-Report.pdf"
+    }
+  ],
+  "bvc": {},
+  "dividends": []
+}

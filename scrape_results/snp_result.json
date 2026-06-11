@@ -1,0 +1,26 @@
+{
+  "ticker": "SNP",
+  "company": "OMV Petrom S.A.",
+  "bvc": {
+    "year": 2026,
+    "revenue": 30891,
+    "expenses": 20361,
+    "operating_result": 3798,
+    "profit_before_tax": 3336,
+    "net_income": 2840,
+    "unit": "million RON",
+    "source": "https://www.omvpetrom.com/ro/despre-noi/guvernanta-corporativa/adunarea-generala-a-actionarilor",
+    "document": "Bugetul OMV Petrom pentru 2026.pdf",
+    "note": "Revenue = Venituri din vanzari. Expenses = Amortizare si alte cheltuieli de exploatare (total operating costs not broken out separately in the budget summary; the 20,361 figure is depreciation + other operating expenses). The parser incorrectly picked up the 2025 Actual column values."
+  },
+  "calendar": [
+    {"date": "2026-04-28", "event": "Adunarea Generala Ordinara Anuala si Extraordinara a Actionarilor (AGOA & AGEA)"},
+    {"date": "2026-05-06", "event": "Plata dividend de baza pentru 2025 si dividend special distribuit in 2026"},
+    {"date": "2026-07-31", "event": "Rezultate financiare semestriale 2026"},
+    {"date": "2026-07-31", "event": "Teleconferinta – prezentare rezultate financiare semestrul I 2026"},
+    {"date": "2026-10-29", "event": "Rezultate financiare trimestrul III 2026"},
+    {"date": "2026-10-29", "event": "Teleconferinta – prezentare rezultate financiare trimestrul III 2026"}
+  ],
+  "scrape_date": "2026-05-31",
+  "bvb_source": "https://bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=SNP"
+}

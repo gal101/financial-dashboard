@@ -58,9 +58,8 @@ function renderMetrics(metrics) {
   var pe = metrics.trailingPE;
   if (pe) items.push({l: 'P/E (TTM)', v: pe.toFixed(2)});
   if (metrics.forwardPE) items.push({l: 'Forward P/E', v: metrics.forwardPE.toFixed(2)});
-  if (metrics.ttm_net_income && metrics.sharesOutstanding) {
-    var eps = metrics.ttm_net_income / metrics.sharesOutstanding;
-    items.push({l: 'EPS (TTM)', v: eps.toFixed(4) + ' RON'});
+  if (metrics.eps) {
+    items.push({l: 'EPS (TTM)', v: metrics.eps.toFixed(4) + ' RON'});
   }
   if (metrics.priceToBook && metrics.priceToBook > 0) items.push({l: 'Price/Book', v: metrics.priceToBook.toFixed(2)});
   if (metrics.dividendYield && metrics.dividendYield > 0) {

@@ -1,0 +1,57 @@
+{
+  "ticker": "H2O",
+  "bvc": {
+    "year": 2026,
+    "revenue": 11939687,
+    "net_income": 3596594,
+    "unit": "mii_lei",
+    "source": "Nota de Fundamentare BVC 2026 - AGOA 29 mai 2026",
+    "source_url": "https://cdn.hidroelectrica.ro/cdn/aga/2026/agoa_29_mai_2026/materiale_informative/punctul_1_-_bvc/nota_de_fundamentare-final_ro.pdf"
+  },
+  "calendar": [
+    {
+      "date": "2026-01-27",
+      "event": "Adunarea Generala Extraordinara a Actionarilor"
+    },
+    {
+      "date": "2026-04-28",
+      "event": "Adunarea Generala Ordinara Anuala a Actionarilor"
+    },
+    {
+      "date": "2026-05-29",
+      "event": "Adunarea Generala Ordinara a Actionarilor"
+    },
+    {
+      "date": "2026-06-03",
+      "event": "Ex-Data dividend 2025"
+    },
+    {
+      "date": "2026-08-13",
+      "event": "Rezultate financiare semestriale 2026"
+    },
+    {
+      "date": "2026-08-17",
+      "event": "Teleconferinta – prezentare rezultate financiare semestrul I"
+    },
+    {
+      "date": "2026-09-08",
+      "event": "Ex Date dividend special"
+    },
+    {
+      "date": "2026-09-09",
+      "event": "Data de Inregistrare dividend special"
+    },
+    {
+      "date": "2026-09-30",
+      "event": "Data Platii dividend special"
+    },
+    {
+      "date": "2026-11-16",
+      "event": "Rezultate financiare trimestrul III 2026"
+    },
+    {
+      "date": "2026-11-17",
+      "event": "Teleconferinta – prezentare rezultate financiare trimestrul III"
+    }
+  ]
+}

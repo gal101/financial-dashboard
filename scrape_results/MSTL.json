@@ -1,0 +1,10 @@
+{
+  "symbol": "MSTL",
+  "nume": "Unknown — symbol not found on BVB",
+  "scraped_at": "2026-06-01T18:40:00Z",
+  "shares_outstanding": null,
+  "metrics": {},
+  "quarterly": [],
+  "annual": [],
+  "error": "Symbol MSTL not found on Bucharest Stock Exchange. BVB.ro details page returns generic/blocked content. BVB infocont returns 404. Watchlist does not contain MSTL. Symbol may not exist or may be delisted."
+}

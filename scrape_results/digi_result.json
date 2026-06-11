@@ -1,0 +1,23 @@
+{
+  "ticker": "DIGI",
+  "bvc": {
+    "year": 2026,
+    "revenue": null,
+    "net_income": null,
+    "note": "BVC not available. Digi Communications N.V. is a Dutch company (not Romanian) and does not produce a Romanian-style 'Buget de Venituri si Cheltuieli' document. Q1 2026 reported revenue: 583M EUR (excl. extraordinary asset sale), EBITDA adjusted: 161.2M EUR. Full year 2026 budget was not published as a separate BVC."
+  },
+  "calendar": [
+    {"date": "2026-03-20", "event": "Adunarea Generala Extraordinara a Actionarilor", "source": "bvb_aga_calendar"},
+    {"date": "2026-05-04", "event": "Modificare calendar financiar 2026 (Raport Curent)", "source": "bvb_current_report"},
+    {"date": "2026-05-08", "event": "Conferinta telefonica investitori - Rezultate T1 2026 (Raport Curent)", "source": "bvb_current_report"},
+    {"date": "2026-05-15", "event": "Raport trimestrial T1 2026 (Raport Curent)", "source": "bvb_current_report"},
+    {"date": "2026-05-18", "event": "Convocare AGA Anuala 29 iunie 2026 (Raport Curent)", "source": "bvb_current_report"},
+    {"date": "2026-05-19", "event": "Decizie ANCOM (Raport Curent)", "source": "bvb_current_report"},
+    {"date": "2026-05-25", "event": "Erste Finest CEElection 2026 - Warsaw (Investor Presentation)", "source": "digi_events"},
+    {"date": "2026-06-29", "event": "AGA Ordinara Anuala 2026", "source": "bvb_financial_calendar"},
+    {"date": "2026-08-14", "event": "Rezultate financiare semestriale 2026", "source": "bvb_financial_calendar"},
+    {"date": "2026-08-14", "event": "Teleconferinta - prezentare rezultate financiare semestrul I 2026", "source": "bvb_financial_calendar"},
+    {"date": "2026-11-13", "event": "Rezultate financiare trimestrul III 2026", "source": "bvb_financial_calendar"},
+    {"date": "2026-11-13", "event": "Teleconferinta - prezentare rezultate financiare trimestrul III 2026", "source": "bvb_financial_calendar"}
+  ]
+}

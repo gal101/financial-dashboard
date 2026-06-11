@@ -43,6 +43,10 @@ def handle_get_portfolio():
             avg_price = h["avg_price"]
             current_price = prices.get(sym, {}).get("close", avg_price)
             tip = h.get("tip", "actiuni")
+            # Safety net: EBTLV* symbols are always Turbo certificates (structured)
+            # Fallback if portfolio_updater.py hasn't run yet after server restart
+            if tip == "actiuni" and sym.startswith("EBTLV"):
+                tip = "struct"
             nume = prices.get(sym, {}).get("name") or sym
             
             invested = qty * avg_price

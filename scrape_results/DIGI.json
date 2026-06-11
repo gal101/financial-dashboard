@@ -1,0 +1,147 @@
+{
+  "symbol": "DIGI",
+  "scraped_at": "2026-05-31T09:40:00Z",
+  "metrics": {
+    "marketCap": 14570000000,
+    "trailingPE": null,
+    "forwardPE": null,
+    "priceToBook": null,
+    "dividendYield": 1.03,
+    "dividendRate": 0.50,
+    "profitMargins": -0.0477,
+    "returnOnEquity": null,
+    "returnOnAssets": null,
+    "beta": 0.96,
+    "revenueGrowth": 0.0304,
+    "earningsGrowth": -0.3333,
+    "debtToEquity": null,
+    "priceToSalesTrailing12Months": 1.266,
+    "freeCashflow": 589190000,
+    "fiftyTwoWeekHigh": null,
+    "fiftyTwoWeekLow": null,
+    "operatingMargins": 0.0704
+  },
+  "quarterly": [
+    {
+      "date": "2024-06-30T00:00:00",
+      "items": {
+        "Total Revenue": 2350000000,
+        "Net Income": -68760000,
+        "Diluted EPS": -0.24
+      }
+    },
+    {
+      "date": "2024-09-30T00:00:00",
+      "items": {
+        "Total Revenue": 2440000000,
+        "Net Income": 146860000,
+        "Diluted EPS": 0.51
+      }
+    },
+    {
+      "date": "2024-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 2570000000,
+        "Net Income": -130750000,
+        "Diluted EPS": -0.46
+      }
+    },
+    {
+      "date": "2025-03-31T00:00:00",
+      "items": {
+        "Total Revenue": 2630000000,
+        "Net Income": 16420000,
+        "Diluted EPS": 0.06
+      }
+    },
+    {
+      "date": "2025-06-30T00:00:00",
+      "items": {
+        "Total Revenue": 2750000000,
+        "Net Income": -4490000,
+        "Diluted EPS": -0.02
+      }
+    },
+    {
+      "date": "2025-09-30T00:00:00",
+      "items": {
+        "Total Revenue": 2840000000,
+        "Net Income": 66330000,
+        "Diluted EPS": 0.23
+      }
+    },
+    {
+      "date": "2025-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 2950000000,
+        "Net Income": -528430000,
+        "Diluted EPS": -1.84
+      }
+    },
+    {
+      "date": "2026-03-31T00:00:00",
+      "items": {
+        "Total Revenue": 2970000000,
+        "Net Income": -82600000,
+        "Diluted EPS": -0.29
+      }
+    }
+  ],
+  "annual": [
+    {
+      "date": "2020-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 6290000000,
+        "Net Income": 301820000,
+        "Diluted EPS": 1.06,
+        "Pretax Income": 511740000
+      }
+    },
+    {
+      "date": "2021-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 7360000000,
+        "Net Income": 242830000,
+        "Diluted EPS": 0.85,
+        "Pretax Income": 405820000
+      }
+    },
+    {
+      "date": "2022-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 8360000000,
+        "Net Income": 418180000,
+        "Diluted EPS": 1.46,
+        "Pretax Income": 495540000
+      }
+    },
+    {
+      "date": "2023-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 9570000000,
+        "Net Income": 1920000000,
+        "Diluted EPS": 6.71,
+        "Pretax Income": 2650000000
+      }
+    },
+    {
+      "date": "2024-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 11170000000,
+        "Net Income": -411890000,
+        "Diluted EPS": -1.44,
+        "Pretax Income": 71600000
+      }
+    },
+    {
+      "date": "2025-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 11510000000,
+        "Net Income": -549190000,
+        "Diluted EPS": -1.91,
+        "Pretax Income": -36240000
+      }
+    }
+  ],
+  "notes": "Sources: TradingView (tradingview.com/symbols/BVB-DIGI/). BVB official site (bvb.ro) blocked by firewall. Yahoo Finance blocked by rate limiting. Google Search blocked by CAPTCHA. Data extracted from TradingView Overview, Income Statement (annual + quarterly), and Cash Flow pages. Balance Sheet data fully blocked behind paywall. Metrics found: marketCap (14.57B RON), dividendYield (1.03%), beta (0.96), revenueGrowth (3.04% FY25 vs FY24), earningsGrowth (-33.33%), profitMargins (-4.77%), operatingMargins (7.04%), priceToSales (1.27), freeCashflow (589.19M RON FY25). Metrics missing (null): trailingPE/forwardPE (negative earnings), priceToBook, returnOnEquity, returnOnAssets, debtToEquity (balance sheet blocked), fiftyTwoWeekHigh/Low (not on TradingView overview). Quarterly: only 8 quarters available (Q2'24-Q1'26) from free TradingView data; task requested 12. Annual: 6 years provided (2020-2025); task requested 5. Diluted EPS for quarterly is approximate (derived from net income / diluted shares ~286.7M). Dividend rate estimated as price * dividendYield. Free cash flow from TradingView cash flow statement table (2025: 589.19M RON). Current price: 48.55 RON (May 29, 2026 close). Earnings are negative TTM, so trailingPE is N/A."
+}

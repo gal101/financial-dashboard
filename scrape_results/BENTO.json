@@ -1,0 +1,73 @@
+{
+  "symbol": "BENTO",
+  "scraped_at": "2026-05-31T09:52:59Z",
+  "metrics": {
+    "marketCap": 124320000,
+    "trailingPE": 14.45,
+    "forwardPE": null,
+    "priceToBook": 2.54,
+    "dividendYield": null,
+    "dividendRate": null,
+    "profitMargins": 0.152,
+    "returnOnEquity": 0.143,
+    "returnOnAssets": 0.0913,
+    "beta": null,
+    "revenueGrowth": -0.423,
+    "earningsGrowth": -0.6093,
+    "debtToEquity": 0.11,
+    "priceToSalesTrailing12Months": 2.57,
+    "freeCashflow": -6530000,
+    "fiftyTwoWeekHigh": 9.0,
+    "fiftyTwoWeekLow": 6.96,
+    "operatingMargins": 0.145
+  },
+  "quarterly": [],
+  "annual": [
+    {
+      "date": "2021-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 27320000,
+        "Net Income": 4540000,
+        "Diluted EPS": 1.03,
+        "Pretax Income": 5230000
+      }
+    },
+    {
+      "date": "2022-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 28860000,
+        "Net Income": 5600000,
+        "Diluted EPS": 0.42,
+        "Pretax Income": 6380000
+      }
+    },
+    {
+      "date": "2023-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 43190000,
+        "Net Income": 13010000,
+        "Diluted EPS": 0.95,
+        "Pretax Income": 14070000
+      }
+    },
+    {
+      "date": "2024-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 73150000,
+        "Net Income": 16420000,
+        "Diluted EPS": 1.17,
+        "Pretax Income": 18160000
+      }
+    },
+    {
+      "date": "2025-12-31T00:00:00",
+      "items": {
+        "Total Revenue": 42210000,
+        "Net Income": 6420000,
+        "Diluted EPS": 0.46,
+        "Pretax Income": 6420000
+      }
+    }
+  ],
+  "notes": "Scraped from TradingView (BVB-BENTO). yfinance returned limited data (only marketCap, 52wk high/low). BVB IR page blocked. Quarterly financials not available (TradingView quarterly view did not load \u2014 likely paywalled). Metrics from TradingView Statistics tab (2025 FY data for ratios). Price: 8.88 RON as of May 29, 2025. Company: 2B Intelligent Soft S.A. \u2014 Romanian IT company on BVB AeRO market."
+}

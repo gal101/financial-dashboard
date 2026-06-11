@@ -1,0 +1,1 @@
+metrics dict is empty — no values extracted

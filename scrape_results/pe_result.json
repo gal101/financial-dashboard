@@ -1,0 +1,43 @@
+{
+  "ticker": "PE",
+  "company": "Premier Energy PLC",
+  "scraped_at": "2026-05-31T15:05:00Z",
+  "bvc": {
+    "found": false,
+    "note": "Premier Energy PLC is a Cyprus-incorporated holding company (reg. HE316455) listed on BVB Main Segment Int'l. It does not publish Romanian-style BVC (Buget de Venituri si Cheltuieli) documents. The AGA page at premierenergygroup.eu/investors/aga/ contains only AGM convocations, annual reports, financial statements, and remuneration reports. No BVC/budget PDF exists for PE.",
+    "aga_url": "https://premierenergygroup.eu/investors/aga/",
+    "ir_website": "https://premierenergygroup.eu",
+    "aga_date_2026": "2026-06-10",
+    "aga_documents": [
+      "Remuneration report (2025 Remuneration report point 3 on the GMS agenda)",
+      "Annual Report 2025",
+      "Standalone financial statement 2025",
+      "Standalone financial statement 2025 (ESEF version)",
+      "Annual Report 2025 (ESEF version)",
+      "Supplemented notice of AGM – 10.06.2026",
+      "Notice of AGM – 10.06.2026",
+      "Proxy form AGA 2026"
+    ]
+  },
+  "calendar": [
+    {"date": "2026-02-26", "event": "Preliminary 2025 Financial Results", "source": "premierenergygroup.eu"},
+    {"date": "2026-03-03", "event": "Analysts and Investors Call (Preliminary 2025 Results)", "source": "premierenergygroup.eu"},
+    {"date": "2026-04-30", "event": "2025 Annual Report", "source": "premierenergygroup.eu"},
+    {"date": "2026-05-27", "event": "Q1 2026 Financial Report", "source": "premierenergygroup.eu"},
+    {"date": "2026-05-28", "event": "Analysts and Investors Call (Q1 2026 Results)", "source": "premierenergygroup.eu"},
+    {"date": "2026-06-10", "event": "Annual General Meeting of Shareholders (AGOA)", "source": "premierenergygroup.eu"},
+    {"date": "2026-08-31", "event": "H1 2026 Financial Report", "source": "premierenergygroup.eu"},
+    {"date": "2026-09-02", "event": "Analysts and Investors Call (H1 2026 Results)", "source": "premierenergygroup.eu"},
+    {"date": "2026-11-24", "event": "Q3 2026 Financial Report", "source": "premierenergygroup.eu"},
+    {"date": "2026-11-26", "event": "Analysts and Investors Call (Q3 2026 Results)", "source": "premierenergygroup.eu"}
+  ],
+  "bvb_calendar": [
+    {"date": "2026-06-10", "event": "Adunarea Generala Ordinara Anuala a Actionarilor", "source": "bvb.ro"}
+  ],
+  "notes": {
+    "investor_relations": "Company's IR is at premierenergygroup.eu (not premierenergy.ro which is the customer-facing site). IR pages: /investors/, /investors/aga/, /investors/financial-results/, /investors/financial-calendar/",
+    "bvc_reason": "Cyprus-based holding company. BVC is a Romanian regulatory document not applicable to Premier Energy PLC. Budget information may be available in the Annual Report or investor presentations.",
+    "calendar_source": "Calendar data sourced from premierenergygroup.eu/investors/financial-calendar/ (primary, more detailed) and bvb.ro FinancialInstruments/Details (secondary, ASF/BVB regulatory calendar)",
+    "bvb_pdf_reports": "Recent BVB reports: Report 18 (29.05.2026 - M&A), Report 17 (28.05.2026 - Q1 earnings call), Report 16 (27.05.2026 - Q1 2026 report), Report 15 (18.05.2026 - Q1 call details), Report 14 (14.05.2026 - Supplemented AGM notice)"
+  }
+}

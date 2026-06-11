@@ -1,0 +1,132 @@
+{
+  "symbol": "SMTL",
+  "nume": "SIMTEL TEAM",
+  "scraped_at": "2026-06-01T20:25:24.028289",
+  "shares_outstanding": 8141731,
+  "metrics": {},
+  "quarterly": [
+    {
+      "date": "2024-03-31",
+      "items": {
+        "Total Revenue": 47340873,
+        "Net Income": 6146102
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2026/04/SMTL-FS-2025.xlsx (T1 2024 from comparison)"
+    },
+    {
+      "date": "2024-06-30",
+      "items": {
+        "Total Revenue": 59174550,
+        "Net Income": 6835503
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2026/04/SMTL-FS-2025.xlsx (S1 2024 comparison - T1)"
+    },
+    {
+      "date": "2024-09-30",
+      "items": {
+        "Total Revenue": 57478870,
+        "Net Income": -4138256
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2025/12/SMTL-FS-T3-2025.xlsx (T3 2024 comparison - S1)"
+    },
+    {
+      "date": "2024-12-31",
+      "items": {
+        "Total Revenue": 190353221,
+        "Net Income": 27983189
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2026/04/SMTL-FS-2025.xlsx (FY2024 comparison - T3 2024)"
+    },
+    {
+      "date": "2025-03-31",
+      "items": {
+        "Total Revenue": 78769121,
+        "Net Income": 5773179
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2026/04/SMTL-FS-2025.xlsx (comparison col)"
+    },
+    {
+      "date": "2025-12-31",
+      "items": {
+        "Total Revenue": 276379927,
+        "Net Income": 7121713
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2026/04/SMTL-FS-2025.xlsx (FY2025 - T3_2025)"
+    },
+    {
+      "date": "2026-03-31",
+      "items": {
+        "Total Revenue": 152132580,
+        "Net Income": -3836819
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2026/05/SMTL_20260519165823_RO-SMTL-Raport-T1.pdf"
+    }
+  ],
+  "annual": [
+    {
+      "date": "2021-12-31",
+      "items": {
+        "Total Revenue": 56141769,
+        "Net Income": 3821089
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2025/03/Situatii-financiare-Consolidate-IFRS-2024_rom.pdf"
+    },
+    {
+      "date": "2022-12-31",
+      "items": {
+        "Total Revenue": 54438328,
+        "Net Income": 3299672
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2025/03/Situatii-financiare-Consolidate-IFRS-2024_rom.pdf"
+    },
+    {
+      "date": "2023-12-31",
+      "items": {
+        "Total Revenue": 297824449,
+        "Net Income": 27106685
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2025/03/Situatii-financiare-Consolidate-IFRS-2024_rom.pdf"
+    },
+    {
+      "date": "2024-12-31",
+      "items": {
+        "Total Revenue": 354347514,
+        "Net Income": 36824538
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2026/04/SMTL-FS-2025.xlsx (comparison col)"
+    },
+    {
+      "date": "2025-12-31",
+      "items": {
+        "Total Revenue": 598367107,
+        "Net Income": 9838751
+      },
+      "source_url": "https://simtel.ro/wp-content/uploads/2026/04/SMTL-FS-2025.xlsx"
+    }
+  ],
+  "bvc": {
+    "2026": {
+      "Total Revenue": 907233124,
+      "Net Income": 33344673,
+      "source_url": "https://simtel.ro/wp-content/uploads/2026/03/SMTL_Buget-de-Venituri-si-Cheltuieli-2026.pdf"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-04-28",
+      "event": "AGEA - Aprobare BVC 2026"
+    },
+    {
+      "date": "2026-04-28",
+      "event": "AGOA - Aprobare situatii financiare 2025"
+    },
+    {
+      "date": "2025-04-25",
+      "event": "AGOA - Aprobare situatii financiare 2024"
+    },
+    {
+      "date": "2024-04-26",
+      "event": "AGOA - Aprobare situatii financiare 2023"
+    }
+  ]
+}
